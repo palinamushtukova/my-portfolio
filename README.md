@@ -2,8 +2,6 @@
 
 Personal portfolio site. Product Manager with a background in EdTech, AI, and learning experience design.
 
-**Live:** https://<your-username>.github.io/<your-repo>/
-
 ## Tech
 
 Plain HTML + React 18 (loaded from CDN) + Babel Standalone — no build step required. Just open `index.html` or serve the folder statically.
